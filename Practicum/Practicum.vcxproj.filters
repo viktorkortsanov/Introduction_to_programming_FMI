@@ -2,5 +2,6 @@
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <ClCompile Include="ExamPrep1\06.c" />
+    <ClCompile Include="Week7\01.c" />
   </ItemGroup>
 </Project>
