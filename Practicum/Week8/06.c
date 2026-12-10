@@ -8,7 +8,7 @@ void printArray(const int arr[], size_t size) {
 }
 
 void swap(int arr[], int idx1, int idx2) {
-	unsigned int temp = arr[idx1];
+	int temp = arr[idx1];
 	arr[idx1] = arr[idx2];
 	arr[idx2] = temp;
 }
