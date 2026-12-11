@@ -3,9 +3,17 @@
 #define MAX_SIZE 1024
 
 void printArray(const int arr[], size_t size) {
+	printf("[");
+
 	for (int i = 0; i < size; i++) {
-		printf("%d ", arr[i]);
+		printf("%d", arr[i]);
+
+		if (i != size - 1) {
+			printf(" ");
+		}
 	}
+
+	printf("]");
 }
 
 int shouldInsert(const int result[], int k, int num) {

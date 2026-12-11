@@ -3,9 +3,17 @@
 #define MAX_SIZE 1024
 
 void printArray(const int arr[], size_t size) {
+	printf("[");
+
 	for (int i = 0; i < size; i++) {
-		printf("%d ", arr[i]);
+		printf("%d", arr[i]);
+
+		if (i != size - 1) {
+			printf(", ");
+		}
 	}
+
+	printf("]");
 }
 
 void mergeArrays(const int arr1[], const int arr2[], int result[], size_t size1, size_t size2) {
