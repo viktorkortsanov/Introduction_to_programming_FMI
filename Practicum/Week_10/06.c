@@ -99,7 +99,7 @@ int main() {
 	int** result = removeRow(matrix, rows, cols, rowIdx);
 
 	if (!result) {
-		free(matrix);
+		freeMatrix(matrix);
 		return -1;
 	}
 
